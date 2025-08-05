@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    
+    <!-- bootsrrap css -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+
+    <!-- custome css -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- media query -->
+    <link rel="stylesheet" href="css/media.css">
+
+    <!-- font awesome -->
+    <link rel="stylesheet" href="css/all.min.css">
+
+    <!-- animation -->
+    <link rel="stylesheet" href="css/animate.min.css">
+
+    <!-- custome carousel -->
+    <link rel="stylesheet" href="css/owl.carousel.min.css">
+    <link rel="stylesheet" href="css/owl.theme.default.min.css">
+
+    <style>
+       .fixed-header{
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        z-index: 999;
+       }
+       .element-item img{
+        width: 100%;
+       }
+       .element-item{
+        padding: 13px;
+       }
+    </style>
+    <!-- <style>
+        .header_bottom{
+            padding: 0 30px;
+        }
+        .header_logo{
+            padding: 15px 0;
+        }
+        header{
+            background-color:darkkhaki;
+        }
+        .main-menu ul li:first-child {
+            margin-left: 0 !important;
+        }
+        .main_menu > ul > li{
+            margin: 0 10px;
+            list-style: none;
+            display: inline-block;
+            position: relative;
+        }
+        .main_menu  a::after{
+            content: '';
+            position: relative;
+            height: 6px;
+            width: 6px;
+            display: inline-block;
+            border-radius: 50%;
+            border: 1px solid #666861;
+            top: -1px;
+            margin-right: 10px;
+            transition-duration: .5s;
+        }
+        .main_menu > ul > li > a{
+            padding: 30px 0;
+        }
+        .main_menu a{
+            display: block;
+            position: relative;
+            font-weight: 400;
+            font-size: 12px;
+            color: #666861;
+            letter-spacing: 3.6px;
+            text-transform: uppercase;
+        }
+        .main_menu > ul > li:hover a{
+            color: #C78665;
+        }
+        .main_menu li:hover a::after{
+            background-color: #C78665;
+        }
+        .sub_menu{
+            padding: 13px 15px 13px 13px;
+            position: absolute;
+            left: -27px;
+            top: 100%;
+            text-align: left;
+            background-color: white;
+            width: 190px;
+            transform-origin: top center;
+            transition: all 0.4s ease 0s;
+            border: 0;
+            box-shadow: 0px 4px 15px rgba(1, 15, 28, 0.06);
+            border: 0;
+        }
+        .main_menu li:hover .sub_menu{
+            visibility: visible;
+            opacity: 1;
+            transform: scaleY(1);
+            z-index: 10;
+        }
+        .sub_menu li{
+            display: block;
+            padding: 0 9px;
+            position: relative;
+        }
+    </style> -->
+</head>
+<body>
+
+    <!-- header -->
+
+    <header class="fixed_header">
+      <div class="bg_color py-sm-0">
+        <div class="container px-0">
+            <div class="row justify-content-between">
+                <div class="col-auto text_color top_header d-none d-lg-block">
+                    <i class="fa-regular fa-clock"></i>
+                    <span class="mx-1">Working: 8.00am - 5.00pm</span>
+                    <i class="fa-regular fa-envelope ms-4"></i>
+                    <a href="mailto:wedding@ovation.com" class="text_color mx-1 hover_text">wedding@ovation.com</a>
+                </div>
+                 <div class="col-lg-auto col-12 social_icon text_color text-center d-none d-sm-block">
+                    <span class="header_text me-2 hover_text ">Help</span>
+                    <span class="header_text mx-2">/</span>
+                    <span class="header_text mx-2 hover_text">Support </span>
+                    <span class="header_text mx-2">/ </span>
+                    <span class="header_text me-5 hover_text">Contact</span>
+                    <span class="header_text">Visit Us:</span>
+                    <a href="#" class="text_color">
+                        <i class="fa-brands fa-facebook-f mx-2 hover_text"></i>
+                        <i class="fa-brands fa-twitter mx-2 hover_text"></i>
+                        <i class="fa-brands fa-linkedin-in mx-2 hover_text"></i>
+                        <i class="fa-brands fa-instagram ms-2 me-1 hover_text"></i>
+                    </a>
+                </div> 
+            </div>
+        </div>
+      </div>
+      <div class="bottom_header">
+        <div class="container-lg px-0 py-4 col-md-auto">
+          <!-- <nav class="navbar position-relative navbar-expand-lg py-0">
+            <div class="container-fluid px-0">
+              <a class="navbar-brand" href="#">
+                <img src="image/logo.svg" alt="Logo">
+              </a>
+              <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+              </button>
+          
+                <div class="collapse navbar-collapse mobile_view w-100" id="navbarSupportedContent">
+                  <ul class="navbar-nav ms-auto d-flex flex-row gap-4 main_menu">
+
+                    <li class="nav-item ">
+                    <div class="header_circle"></div>
+
+                      <a class="nav-link ms-3" aria-current="page" href="index.html">HOME</a>
+                    </li>
+                    <li class="nav-item ">
+                    <div class="header_circle"></div>
+
+                      <a class="nav-link ms-3" href="about_page.html">PAGES</a>
+                      <ul class="dropdown-menu border-0 sub_menu" >
+                        <li><a class="dropdown-item text_color header_line" href="about_page.html">ABOUT PAGE</a></li>
+                        <li><a class="dropdown-item text_color header_line1" href="team_page.html">TEAM PAGE</a></li>
+                        <li><a class="dropdown-item text_color header_line2" href="team_detail.html">TEAM DETAILS</a></li>
+                        <li><a class="dropdown-item text_color header_line3" href="faq_page.html">FAQ PAGE</a></li>
+                        <li><a class="dropdown-item text_color header_line4" href="reservation_page.html">RESERVATION PAGE</a></li>
+                        <li><a class="dropdown-item text_color header_line5" href="pricing_page.html">PRICING PAGE</a></li>
+                      </ul>
+                    </li>
+                    <li class="nav-item ">
+                    <div class="header_circle"></div>
+
+                      <a class="nav-link ms-3" href="case_studies_page.html">PORTFOLIO</a>
+                      <ul class="dropdown-menu border-0 sub_menu" >
+                        <li><a class="dropdown-item text_color header_line6" href="case_studies_page.html">CASE STUDIES PAGE</a></li>
+                        <li><a class="dropdown-item text_color header_line7" href="portfolio_detail.html">PORTFOLIO DETAILS</a></li>
+                      </ul>
+                    </li>
+                    <li class="nav-item ">
+                    <div class="header_circle"></div>
+
+                      <a class="nav-link ms-3" href="blog.html">Blog</a>
+
+                    </li>
+                    <li class="nav-item ">
+                    <div class="header_circle"></div>
+
+                      <a class="nav-link ms-3" href="shop_grid.html">SHOP</a>
+                      <ul class="dropdown-menu border-0 sub_menu" >
+                        <li><a class="dropdown-item text_color header_line8" href="shop_grid.html">SHOP GRID</a></li>
+                      <li><a class="dropdown-item text_color header_line9" href="shop_detail.html">SHOP DETAILS</a></li>
+                      </ul>
+                    </li>
+                    <li class="nav-item ">
+                    <div class="header_circle"></div>
+
+                      <a class="nav-link ms-3" href="contact.html">Contacts</a>
+                    </li>
+                  </ul>
+                </div>
+                <div class="ps-4 pe-0 d-none d-lg-block">
+                  <button class="btn" type="submit">GET A QUOTATION</button>
+                </div>
+              </div>
+            </div>
+          </nav> -->
+          <nav class="navbar position-relative navbar-expand-lg py-0">
+            <div class="container-fluid px-0">
+              <a class="navbar-brand" href="#">
+                <img src="image/logo.svg" alt="Logo">
+              </a>
+              <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+              </button>
+          
+              <div class="collapse navbar-collapse mobile_view" id="navbarSupportedContent">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0 main_menu">
+                  <li class="nav-item mx-1">
+                    <div class="header_circle"></div>
+                    <a class="nav-link text_color mx-3" href="index.html" role="button">HOME</a>
+                  </li>
+                  <li class="nav-item dropdown mx-1">
+                    <div class="header_circle"></div>
+                    <a class="nav-link text_color mx-3" href="about_page.html" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                      PAGES<i class="fa-solid fa-angle-down ms-2"></i>
+                    </a>
+                    <ul class="dropdown-menu sub_menu">
+                      <li><a class="dropdown-item text_color header_line" href="about_page.html">ABOUT PAGE</a></li>
+                      <li><a class="dropdown-item text_color header_line1" href="team_page.html">TEAM PAGE</a></li>
+                      <li><a class="dropdown-item text_color header_line2" href="team_detail.html">TEAM DETAILS</a></li>
+                      <li><a class="dropdown-item text_color header_line3" href="faq_page.html">FAQ PAGE</a></li>
+                      <li><a class="dropdown-item text_color header_line4" href="reservation_page.html">RESERVATION PAGE</a></li>
+                      <li><a class="dropdown-item text_color header_line5" href="pricing_page.html">PRICING PAGE</a></li>
+                    </ul>
+                  </li>
+                  <li class="nav-item dropdown mx-1">
+                    <div class="header_circle"></div>
+                    <a class="nav-link text_color mx-3" href="case_studies_page.html" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                      PORTFOLIO<i class="fa-solid fa-angle-down ms-2"></i>
+                    </a>
+                    <ul class="dropdown-menu sub_menu">
+                      <li><a class="dropdown-item text_color header_line6" href="case_studies_page.html">CASE STUDIES PAGE</a></li>
+                      <li><a class="dropdown-item text_color header_line7" href="portfolio_detail.html">PORTFOLIO DETAILS</a></li>
+                    </ul>
+                  </li>
+                  <li class="nav-item mx-1">
+                    <div class="header_circle"></div>
+                    <a class="nav-link text_color mx-3" href="blog.html" role="button">BLOG</a>
+                  </li>
+                  <li class="nav-item dropdown mx-1">
+                    <div class="header_circle"></div>
+                    <a class="nav-link text_color mx-3" href="shop_grid.html" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                      SHOP<i class="fa-solid fa-angle-down ms-2"></i>
+                    </a>
+                    <ul class="dropdown-menu sub_menu">
+                      <li><a class="dropdown-item text_color header_line8" href="shop_grid.html">SHOP GRID</a></li>
+                      <li><a class="dropdown-item text_color header_line9" href="shop_detail.html">SHOP DETAILS</a></li>
+                    </ul>
+                  </li>
+                  <li class="nav-item mx-1">
+                    <div class="header_circle"></div>
+                    <a class="nav-link text_color mx-3" href="contact.html" role="button">CONTACT</a>
+                  </li>
+          
+                </ul>
+                <div class="ps-4 pe-0 d-none d-lg-block">
+                  <button class="btn" type="submit">GET A QUOTATION</button>
+                </div>
+              </div>
+            </div>
+          </nav>
+        </div>
+      </div>
+    
+    </header>
+
+  <!-- silder -->
+
+  <section>
+    <div class="slider_background">
+        <div class="container">
+          <div class="owl-carousel owl-theme" id="banner_section">
+            <div class="row flex-row-reverse">
+              <div class="col-lg-6 col-md-12">
+                <div class="slider_content">
+                  <div class="s_content">
+                    <span class="wow animate__fadeInDown">December 29</span>
+                    <p class="wow animate__fadeInDown">Are getting married! Save the date:</p>
+                    <h1 class="text_color wow animate__fadeInDown">MARY & PETE</h1>
+                    <h1 class="text_color wow animate__fadeInUp"> LAVISH WEDDING</h1>
+                    <button class="btn wow animate__fadeInUp slider">MAKE RESERVATION </button>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-6 slider_image">
+                <div class="img_1 mt-5 wow animate__fadeInLeft">
+                  <img src="image/hero_1_2.png" alt="" >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+    </div>
+  </section>
+
+   <section>
+    <div class="container sec1_space">
+        <div class="row flex-row-reverse align-items-center justify-content-between our_section">
+          <div class="col-lg-7">
+            <div class="owl-carousel owl-theme" id="about_section">
+              <div class="about_image  wow animate__fadeInLeft">
+                <img src="image/about_1-1.png" alt="">
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-5 about_sec">
+            <div class="owl-carousel owl-theme" id="about_text">
+              <div class="about_content wow animate__flipInX">
+                <span class="title">OUR WEDDING</span>
+                <h2 class="text_color">OUR WEDDING STORY TO DATE</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipiscing elit sociosqu integer, suscipit nascetur aliquet posuere aptent vehicula ligula pulvinar praesent. </p>
+                <a href="#">
+                  <div class="btn">MAKE RESERVATION</div>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+    </div>
+  </section>
+    <!-- <header>
+        <div class="header_bottom py-3">
+            <div class="menu_area">
+                <div class="container-fluid">
+                    <div class="row align-items-center justify-content-between">
+                        <div class="col-auto">
+                            <div class="header_logo">
+                                <a href="index.html">
+                                    <img src="image/logo.svg" alt="">
+                                </a>
+                            </div>
+                        </div>
+                        <div class="col-auto">
+                            <nav class="main_menu d-none d-lg-inline-block">
+                                <ul>
+                                    <li class="header_menu_item">
+                                        <a href="#">Home</a>
+                                        <ul class="sub_menu">
+                                            <li><a href="#"> MULTIPLE</a></li>
+                                            <li><a href="#"> RTL</a></li>
+                                        </ul>
+                                    </li>
+                                </ul>
+                            </nav>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header> -->
+    
+    <div class="container">
+      <div class="button-group filter-button-group mt-4 text-center">
+            <button data-filter="*" class="p-2">All</button>
+            <button data-filter=".baby" class="p-2">Baby</button>
+            <button data-filter=".men" class="p-2">Men</button>
+            <button data-filter=".women" class="p-2">Women</button>
+        </div>
+
+          <div class="row grid">
+            <div class="element-item col-4 women">
+              <a href="css/1.webp" class="group">
+                  <img src="css/1.webp" alt="">
+              </a>
+            </div>
+            <div class="element-item col-4 women">
+              <a href="css/2.jpg" class="group">
+                <img src="css/2.jpg" alt="">
+              </a>
+            </div>
+            <div class="element-item col-4 men">
+              <a href="css/6.webp" class="group">
+                <img src="css/6.webp" alt="">
+              </a>
+            </div>
+            <div class="element-item col-4 women">
+              <a href="css/8.webp" class="group">
+                <img src="css/8.webp" alt="">
+              </a>
+            </div>
+            <div class="element-item col-4 baby">
+              <a href="css/9.webp" class="group">
+                <img src="css/9.webp" alt="">
+              </a>
+            </div>
+            <div class="element-item col-4 baby">
+              <a href="css/10.webp" class="group">
+                <img src="css/10.webp" alt="">
+              </a>
+            </div>
+            <div class="element-item col-4 men">
+              <a href="css/5.webp" class="group">
+                <img src="css/5.webp" alt="">
+              </a>
+            </div>
+            <div class="element-item col-4 women">
+              <a href="css/3.webp" class="group">
+                <img src="css/3.webp" alt="">
+              </a>
+            </div>
+            <div class="element-item col-4 baby">
+              <a href="css/7.webp" class="group">
+                <img src="css/7.webp" alt="">
+              </a>
+            </div>
+          </div>
+    </div>
+
+  
+
+    <script>
+      $(window).scroll(function(){
+        var h = $(window).scrollTop()
+        if(h>520)
+        {
+          $('header').addClass('.fixed-header');
+        }else{
+          $('header').removeClass('.fixed-header');
+        }
+      })
+
+      var $grid = $('.grid').isotope({
+        // options
+      });
+      // filter items on button click
+      $('.filter-button-group').on( 'click', 'button', function() {
+        var filterValue = $(this).attr('data-filter');
+        $grid.isotope({ filter: filterValue });
+      });
+
+    </script>
+        <!-- custome bootstrap -->
+        <script src="js/bootstrap.bundle.min.js"></script>
+    
+        <!-- custome js -->
+        <script src="js/jquery-3.7.1.min.js"></script>
+        <script src="js/owl.carousel.min.js"></script>
+        <script src="js/script.js"></script>
+    
+        <!-- custome animation -->
+        <script src="js/wow.js"></script>
+
+</body>
+</html>

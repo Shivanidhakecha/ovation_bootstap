@@ -1,0 +1,2085 @@
+
+@media screen  and (max-width:1440px){
+    .social_circle{
+        width: 380px;
+        height: 413px;
+    }
+    /* #social_section .owl-stage-outer .owl-stage .owl-item.active{
+        width: 360px !important;
+        padding-left: 50px;
+    } */
+    /* #social_section .owl-stage .owl-item.active{
+        display: flex;
+        align-items: center;
+    } */
+    .social_icon_box{
+        position: absolute;
+        top: -15%;
+        left: 120px;
+    }
+    .social_content{
+        position: absolute;
+        top: 45%;
+        left: 20%;
+    }
+    .social_content1{
+        position: absolute;
+        top: 45%;
+        left: 25%;
+    }
+    .social_content2{
+        position: absolute;
+        top: 45%;
+        left: 22%;
+    }
+    .video_img{
+        position: absolute;
+        top: 20%;
+        left: 85%;
+      }
+    .flower_img{
+        position: absolute;
+        top: -75.5%;
+        left: 67.6%;
+        mix-blend-mode: luminosity;
+    }
+    /* .blog_grid1{
+        width: 616px;
+        height: 212.6px;
+    }
+    .blog-contact1{
+        width: 356.6px !important;
+        height: 211.2px;
+        padding: 35px;
+    }
+    .blog-contact1 h3{
+        margin-bottom: 0;
+    }
+    .blog_sec_box{
+        width: 640px;
+    } */
+    /* .blog_grid{
+        width: 296px;
+    } */
+    /* .blog-contact{
+        padding: 35px 30px;
+    }
+    .blog_meta{
+        font-size: 14px !important;
+    }
+    .blog_meta a ~ a{
+        margin-left: 0;
+    }
+    .blog_meta a{
+        font-size: 14px !important;
+    }
+    .blog-contact h3{
+        margin-bottom: 0;
+    } */
+    /* .portfolio_img img{
+        height: 641px !important;
+        width: 100%;
+        object-fit: cover;
+    } */
+    /* .portfolio_img1 img{
+        height: 310px;
+        width: 100%;
+        object-fit: cover;
+    } */
+    /* .img_hover{
+        height: 641px;
+        position: absolute;
+        top: 7%;
+    } */
+    /* .img_hover1{
+        height: 310px !important;
+    } */
+    /* .img_hover2{
+        height: 310px;
+    } */
+    /* .product_img{
+        width: 264px !important;
+        height: 252px;
+        object-fit: cover;
+    } */
+    /* .product_img img {
+        position: relative;
+        width: 264px !important;
+        height: 252px !important;
+        overflow: hidden;
+        object-fit: cover;
+    }
+    .product_img::before{
+        width: 264px !important;
+        height: 252px;
+    } */
+    .hover_box{
+        position: absolute;
+        top: 100%;
+        /* left: 69px !important; */
+    }
+    .contact_sec img{
+        width: 1440px;
+        height: 1000px;
+    }
+    .contact_background{
+        width: 1200px;
+        height: 580px !important;
+        position:absolute;
+        top: 135%;
+        transform: translateY(-135%);
+        left: 4%;
+    }
+    /* .form_sec{
+        width: 530px;
+    } */
+    /* .form_sec1{
+        width: 353px;
+    } */
+    /* .blog_box1{
+        position: absolute;
+        top: 0px;
+        left: 45%;
+        width: 481px;
+        height: 248px;
+    }
+    .blog_img1 img{
+        width: 391px;
+        height: 248px;
+    }
+    .first_detail{
+        margin-bottom: 20px;
+    } */
+    /* .blog_detail h3 a{
+        font-size: 30px !important;
+        margin-bottom: 25px;
+    } */
+    /* .blog_detail a{
+        font-size: 20px;
+        font-weight: 500;
+        font-family: "Prompt", sans-serif;
+        text-underline-offset: 6px;
+    } */
+    /* .blog_section{
+        position: relative;
+        top: -56%;
+        left: 0;
+    }
+    .blog_img img{
+        width: 416px;
+        height: 290px;
+    }   
+    .blog_detail1{
+        margin-top: 50px;
+    } */
+
+    /* ....about page.... */
+
+    /* .about_thumb_img{
+        width: 648px !important;
+        height: 551px !important;
+        display: flex;
+        align-items: end;
+        justify-content: end;
+    }
+    .about_content_wrap h2{
+        font-size: 55px;
+    }
+    .about_content_wrap{
+        width: 648px;
+    } */
+}
+
+@media screen and (max-width:992px){
+    
+    .container-fluid{
+        padding: 0 10px !important;
+    }
+    .navbar-toggler{
+        border: none;
+        box-shadow: none !important;
+        padding: 0;
+    }
+    .mobile_view{
+        background-color: white;
+        position: absolute;
+        left: 0;
+        top: 100%;
+        width: 100%;
+        box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+        z-index: 10;
+    }
+    .sub_menu{
+        width: 100%;
+    }
+    .slider_background{
+        height: 1020px !important;
+    }
+    .about_image img{
+        width: 100%;
+    }
+    .product_img{
+        width: 294px ;
+    }
+    .product_img img {
+        position: relative;
+        width: 294px ;
+        height: 210px ;
+        overflow: hidden;
+        object-fit: cover;
+    }
+    .product_img::before{
+        content: '';
+        width: 100%;
+        height: 281px;
+    }
+    .contact_sec img{
+        width: 991px !important;
+        height: 1170px;
+        object-fit: cover;
+    }
+    .contact_background{
+        padding: 120px 60px;
+        width: 850px;
+        height: 700px;
+        position:absolute;
+        top: 132%;
+        left: -80px;
+        transform: translateY(-132%);
+    }
+    .form_text{
+        width: 771px;
+        margin-bottom: 20px;
+    }
+    .form_text input{
+        width: 771px;
+    }
+    .form_sec{
+        width: 572px;
+    }
+    .form_text1 input{
+        width: 771px;
+    }
+    .form_text1{
+        width: 771px;
+    }
+    .form_sec1{
+        width: 572px;
+    }
+    .slider_box{
+        width: 444px;
+    }
+    /* .owl-item.active{
+        width: 444px !important ;
+    } */
+}
+@media screen and (min-width:992px) and (max-width:1199px){
+
+    .nav-link{
+        padding-left: 0 !important;
+        padding-right: 0 !important;
+    }
+    .s_content h1{
+        font-size: 44px;
+    }
+    .btn{
+        font-size: 12px;
+    }
+    .service-card{
+        padding: 0px 34px 50px;
+        height: 355.1px;
+    }
+    .service-card-icon{
+        margin-bottom: -30px;
+    }
+    .service-card-contact{
+        height: 160.5px;
+    }
+    .service-card-contact span{
+        margin-bottom: 14px;
+    }
+    .video_img img{
+        height: 180px;
+        width: 157px;
+    }
+    .counter_circle{
+        margin-top: 0;
+    }
+    .flower_img {
+        position: absolute;
+        top: -56%;
+        left: 48.5%;
+        mix-blend-mode: luminosity;
+    }
+    .portfolio_img img{
+        height: 422px !important;
+        width: 100%;
+        object-fit: cover;
+    }
+    .portfolio_img1 img{
+        height: 200px;
+        width: 100%;
+        object-fit: cover;
+    }
+    .img_hover{
+        width: 100%;
+        height: 428px;
+        position: absolute;
+        top: 10%;
+        left: 0;
+    }
+    .img_hover1{
+        width: 100% !important;
+        height: 200px !important;
+    }
+    .portfolio_circle{
+        position: absolute;
+        top: 45%;
+        left: 40%;
+    }
+    .product{
+        padding: 0;
+        width: 240px;
+    }
+    .poduct_section{
+        height: 334px;
+        width: 240px;
+        padding-left: 16px !important;
+    }
+    .product_box{
+        border: 1px solid #E3E5DE;
+        padding: 20px;
+        width: 216px;
+        height: 344px;
+    }
+    .product_img {
+        position: relative;
+        width: 174px !important;
+        height: 166px !important;
+        overflow: hidden;
+        object-fit: cover;
+    }
+    .product_img img{
+        position: relative;
+        width: 174px;
+        height: 166px;
+        overflow: hidden;
+        object-fit: cover;
+    } 
+    .product_img::before{
+        content: '';
+        width: 174px !important;
+        height: 166px !important;
+        position: absolute;
+        top: 0;
+        left: 0;
+        background-color: rgb(34, 35, 40);
+        z-index: 1;
+        opacity: 0;
+        visibility: hidden;
+        transition-duration: .5s;
+    }
+    .hover_box{
+        padding: 13px 15px;
+        position: absolute;
+        top: 100%;
+        left: 22px !important;
+        width: 128px;
+        height: 50px;
+    }
+    .contact_sec img{
+        width: 1024px !important;
+        height: 835px !important;
+        object-fit: cover;
+    }
+    .contact_background{
+        padding: 70px 60px;
+        width: 924px !important;
+        height: 490px !important;
+        position:absolute;
+        top: 135%;
+        transform: translateY(-135%);
+        left: 1% !important;
+    }
+    .form_sec{
+        width: 426px;
+    }
+    .form_sec1{
+        width: 283px;
+    }
+    .form_text{
+        width: 400px !important;
+    }
+    .form_text1{
+        width: 252px !important;
+    }
+    .form_text .input_field1{
+        width: 400px !important;
+    }
+    .form_text1 .input_field2{
+        width: 252px !important;
+    }
+    .slider_box{
+        width: 460px;
+        height: 374px;
+    }
+    .blog_grid{
+        width: 304.6px;
+    }
+    .blog_img img{
+        width: 304.6px !important;
+    }
+    .blog-contact{
+        padding: 35px 30px;
+    }
+    .blog-contact h3{
+        margin-bottom: 0;
+    }
+    .blog_meta a ~ a{
+        margin-left: 0;
+    }
+    .blog_meta a{
+        font-size: 14px;
+    }
+    /* .blog_img1{
+        width: 260px !important;
+        height: 211px !important;
+    }
+    .blog_img1 img{
+        width: 260px !important;
+        height: 211px !important;
+    }
+    .blog_img{
+        position: absolute;
+        top: -49%;
+        left: 0;
+    }
+    .blog_img img{
+        width: 296px !important;
+        height: 203px !important;
+    }
+    .blog_box1{
+        padding: 35px;
+        width: 356px !important;
+        height: 210px !important;
+        position: absolute;
+        top: 1px;
+        left: 42.2% !important;
+    }
+    .blog_box{
+        width: 294px !important;
+        height: 243px !important;
+        padding: 35px 30px;
+        position: absolute;
+        top: 39%;
+        left: 1px;
+    } */
+    /* .blog_detail1 .first_detail a{
+        font-size: 12px !important;
+    } */
+    .journal_blog1{
+        position: absolute;
+        top : 25%!important;
+        left: 67.5%;
+    }
+    .first_detail a{
+        font-size: 14px !important;
+    }
+    .journal_sec{
+        padding-bottom: 120px;
+    }
+    .submit_btn{
+        position: absolute;
+        top: 10px;
+        left: 65%;
+    }
+
+    /* ....about page.... */
+
+    .about_menu{
+        margin-left: 50%;
+    }
+    .about_thumb_img img{
+        width: 456px !important;
+        height: 467px !important
+    }
+    .about_content_wrap h2{
+        font-size: 45px;
+    }
+    .about_content_wrap{
+        width: 456px;
+    }
+    .about_content_wrap_section{
+        width: 520px;
+        padding-left: 40px;
+        margin-left: 16px;
+    }
+    .skill_line .progress_number{
+        margin-left: 73%;
+    }
+    .team_card_img{
+        width: 296px;
+        height: 402px;
+        margin-bottom: 29px;
+    }
+    .team_card_img1{
+        width: 296px;
+        height: 402px;
+        margin-bottom: 29px;
+    }
+    .team_card_img2{
+        width: 296px;
+        height: 402px;
+        margin-bottom: 29px;
+    }
+    .team_card_img::before{
+        width: 296px;
+        height: 402px;
+    }
+    .team_card_img img{
+        width: 296px;
+        height: 402px;
+    }
+    .team_card_img1::before{
+        width: 296px;
+        height: 402px;
+    }
+    .team_card_img1 img{
+        width: 296px;
+        height: 402px;
+    }
+    .team_card_img2::before{
+        width: 296px;
+        height: 402px;
+    }
+    .team_card_img2 img{
+        width: 296px;
+        height: 402px;
+    }
+
+    /* .....team page.... */
+    .about_menu_team{
+        margin-left: 51%;
+    }
+
+    /* ....team detail.... */
+
+    .about_card_box{
+        margin-top: 30px;
+    }
+    .about_menu_teamdetail{
+        margin-left: 43.5%;
+    }
+
+    /* ....faq page.... */
+
+    .accordion_area{
+        padding: 45px 80px;
+    }
+
+    /* ....pricing page.... */
+
+    .about_menu_price{
+        margin-left: 50.5%;
+    }
+    .pricing_card{
+        padding: 40px 30px;
+    }
+    .pricing_card h3{
+        font-size: 24px;
+    }
+    .pricing_card_box .btn{
+        margin-left: 15%;
+    }
+    .pricing_card_box{
+        padding: 30px 35px 0;
+    }
+
+    /*..... case studies page...... */
+
+    .project_card_detail h3 a{
+        font-size: 24px;
+    }
+    .about_menu_case{
+        margin-left: 43%;
+    }
+
+    /*....... portfolio detail..... */
+
+    .page_detail{
+        margin-top: 40px;
+        width: 936px;
+    }
+    .about_menu_portfolio{
+        margin-left: 35.2%;
+    }
+    .page_image{
+        width: 936px;
+    }
+    .page_image img{
+        height: 475.6px;
+    }
+
+    /* ..........blog page......... */
+
+    .post_content h3 a{
+        font-size: 30px;
+    }
+    .about_menu_blog{
+        margin-left: 50.2%;
+    }
+    .blog_post_img1{
+        width: 193.8px;
+        height: 210.7px;
+    }
+    .blog_post_img1 img{
+        width: 193.8px;
+        height: 210.7px;
+    }
+    .post_content1{
+        width: 344.6px;
+        height: 210.7px;
+        position: absolute;
+        top: 0;
+        left: 36%;
+    }
+    .blog_line::before{
+        width: 31%;
+        height: 1.5px;
+    }
+    .blog_line1::before{
+        width: 53%;
+    }
+    .blog_sidebar_sec2{
+        padding: 30px;
+        height: 425.7px;
+    }
+    .blog_sidebar_sec3{
+        padding: 30px;
+        height: 270.7px;
+    }
+    .blog_sidebar_sec4{
+        padding: 30px;
+        height: 330.7px;
+    }
+    .widget_line::after{
+        position: absolute;
+        top: 26%;
+        left: 40px;
+    }
+    .widget_line1::after{
+        position: absolute;
+        top: 18%;
+        left: 30px;
+    }
+    .widget_line2::after{
+        position: absolute;
+        top: 28%;
+        left: 30px;
+    }
+    .widget_line3::after{
+        position: absolute;
+        top: 22%;
+        left: 30px;
+    }
+    .blog_search_box input{
+        width: 376px;
+    }
+    .pagination_area{
+        margin-bottom: 0;
+    }
+    .pagination_area ul{
+        margin-bottom: 0;
+    }
+    .blog_space{
+        height: 2250px;
+    }
+
+    /* .......shop grid......... */
+
+    .shop_box_sec{
+        padding-top: 4%;
+    }
+    .pagination_area{
+        padding-top: 5%;
+    }
+    .shop_footer{
+        margin-top: 10%;
+    }
+    .about_menu_contact{
+        margin-left: 47%;
+    }
+    .about_menu_grid{
+        margin-left: 50%;
+    }
+    .about_menu_detail{
+        margin-left: 47.1%;
+    }
+}
+@media screen and (max-width:959px){
+    
+    .product_sec .sec_hover{
+        width: 294px !important;
+    }
+}
+
+@media screen  and (max-width:768px){
+
+    .header_circle{
+        display: none;
+    }
+    .s_content h1{
+        font-size: 44px;
+        text-align: center;
+    }
+    .s_content span{
+        text-align: center !important;
+    }
+    .contact_sec img{
+        width: 100%;
+    }
+    .slider_background{
+        height: 1020px !important;
+    }
+    .blog-circle{
+        width: 720px !important;
+        height: 830px !important;
+        margin-left: 10px;
+    }
+    .service-card{
+        padding: 0px 54px 50px;
+        height: 355.1px;
+    }
+    .service-card-contact{
+        width: 228px;
+        height: 160.5px;
+    }
+    .service-card-contact span{
+        margin-bottom: 14px;
+    }
+    .service-card-icon{
+        margin-bottom: -30px;
+    }
+    .blog-section{
+        height: 415.1px;
+    }
+    /* #social_section .owl-stage-outer .owl-stage .owl-item.active{
+        width: 360px !important;
+        padding-left: 30px;
+    } */
+    /* .social_circle{
+        height: 355px !important;
+        width: 336px !important;
+    } */
+    .img_1{
+        height: 586px;
+        width: 696px;
+    }
+    .about_sec{
+        padding: 0 25px;
+    }
+    /* .sec1_space{
+        padding: 80px 0;
+    }
+    .social_icon_box{
+        position: absolute;
+        top: -17% !important;
+        left: 95px !important;
+    } */
+    /* .social_content{
+        position: absolute;
+        top: 45%;
+        left: 16% !important;
+    }
+    .social_content1{
+        position: absolute;
+        top: 45%;
+        left: 23%;
+    }
+    .social_content2{
+        position: absolute;
+        top: 45%;
+        left: 18% !important;
+    }
+    .party_circle{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding-left: 45%;  
+    } */
+    .counter_circle{
+        margin-top: 0 !important;
+        margin-bottom: 50px;
+        margin-left: 70px !important;
+    }
+    .sec_background{
+        padding-bottom: 0;
+        padding-top: 230px;
+    }
+    .counter-value{
+        padding: 0 20px !important;
+    }
+    .counter_text p{
+        padding: 0 0 0 20px !important;
+    }
+    .video_text{
+        padding-top: 80px;
+    }
+    .video img{
+        padding-top: 25px;
+    }
+    .play_btn > i{
+        font-size: 20px;
+        width: 80px;
+        height: 80px;
+    }
+    .video_sec a i{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .sec5_space{
+        padding-top: 80px;
+    }
+    .poduct_section{
+        margin-top: -24px;
+    }
+    .product_box{
+        border: 1px solid #E3E5DE;
+        padding: 20px;
+        width: 336px;
+        height: 418px;
+    }
+    .product_img {
+        position: relative;
+        width: 294px !important;
+        height: 281px !important;
+        overflow: hidden;
+        object-fit: cover;
+    }
+    .product_img img {
+        position: relative;
+        width: 294px !important;
+        height: 281px !important;
+        overflow: hidden;
+        object-fit: cover;
+    }
+    .product_img::before{
+        content: '';
+        width: 294px !important;
+        height: 281px !important;
+    }
+    .hover_box{
+        position: absolute;
+        top: 100%;
+        left: 26% !important;
+    }
+    .contact_sec img{
+        width: 768px !important;
+        height: 1300px !important;
+        object-fit: cover;
+        padding: 80px 0;
+    }
+    .contact_background{
+        padding: 70px 60px;
+        width: 668px !important;
+        height: 870px !important ;
+        position:absolute;
+        top: 125%;
+        left: 12px !important;
+        transform: translateY(-125%);
+    }
+    .form_btn button{
+        text-align: center;
+        margin-top: 20px;
+        margin-left: 34%;
+    }
+    .form_text{
+        width: 548px !important;
+    }
+    .form_text input{
+        width: 548px !important;
+    }
+    .form_sec{
+        width: 580px !important;
+        margin-bottom: 20px;
+    }
+    .form_text1 input{
+        width: 548px !important;
+    }
+    .form_text1{
+        width: 548px;
+        height: 60px !important;
+        margin-top: none !important;
+    }
+    .form_sec1{
+        width: 548px !important;
+        margin-bottom: 20px;
+    }
+    .portfolio_grid{
+        display: grid;
+        grid-template-columns: 100%;
+        gap: 20px;
+    }
+    .portfolio_background{
+        padding: 80px 0;
+    }
+    /* .portfolio_img1{
+        height: 200px !important;
+    } */
+    .social_text h2{
+        margin-bottom: 30px !important;
+    }
+    .slider_box{
+        width: 332px;
+        height: 400px;
+    }
+    .blog_grid{
+        margin-top: 30px;
+    }
+    /* .blog_img img{
+        width: 715px !important;
+        height: 477px !important;
+    }
+    .blog_img{
+        position: absolute;
+        top: 65%;
+        left: 0;
+    }
+    .blog_box{
+        width: 715px !important;
+        height: 180px !important;
+        padding: 35px 30px;
+        position: absolute;
+        top: 272%;
+        left: 1px;
+    }
+    .blog_detail1 .first_detail a{
+        font-size: 12px !important;
+    } */
+    /* .blog_grid{
+        width: 696.6px !important;
+    }
+    .blog_img img{
+        width: 696.6px !important;
+        height: 477px !important;
+    }
+    .blog_sec_box{
+        margin-top: 30px;
+        width: 696px;
+    }
+    .blog_grid1{
+        width: 696px;
+    }
+    .blog_img1{
+        width: 270px;
+        height: 211.2px;
+    }
+    .blog_img1 img{
+        width: 270px !important;
+        height: 211.2px !important;
+    } */
+    .sec8_space {
+        padding: 80px 0;
+    }
+    /* .journal_blog1{
+        position: absolute;
+        top : 72.5% !important; 
+        left: 0;
+    } */
+    /* .footer_background{
+        height: 900px;
+    }  */
+    .footer_first{
+        width: 360px;
+        height: 245px;
+    }
+    .email{
+        width: 336px;
+    }
+    .form_email{
+        margin-bottom: 15px;
+    }
+    .submit_btn{
+        position: absolute;
+        top: 10px;
+        left: 68%;
+    }
+    .footer_end{
+        height: 49px;
+    }
+
+    /* ....about page.... */
+
+    .about_menu{
+        margin-left: 30%;
+    }
+    .thumb_section{
+        padding: 80px 0;
+    }
+    .about_content_wrap{
+        width: 696px;
+    }
+    .about_thumb_img{
+        width: 696px !important;
+        height: 551px !important;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .counter_sec_about{
+        width: 720px;
+        height: 500px;
+        padding-bottom: 10px;
+    }
+    .about_counter{
+        display: flex;
+        justify-content: center;
+    }
+    .about_thumb img{
+        width: 537px;
+        height: 631px;
+    }
+    .about_content_wrap_section{
+        margin-left: 0;
+        padding-left: 0;
+        border: 0;
+        margin-top: 30px;
+    }
+    .about_content_wrap_section p{
+        margin-bottom: 30px;
+    }
+    .skill_line font{
+        margin-left: 82%;
+    }
+    .skill_line .progress_number{
+        margin-left: 81.3%;
+    }
+    .skill_line .progress_number1{
+        margin-left: 83%;
+    }
+    .team_card_img img{
+        height: 456px;
+        width: 336px;
+    }
+    .team_card_img2 img{
+        height: 456px;
+        width: 336px;
+    }
+    .team_card_img1 img{
+        height: 456px;
+        width: 336px;
+    }
+
+    /* .....team page.... */
+    .about_menu_team{
+        margin-left: 32.5%;
+    }
+
+    /* ....team detail.... */
+
+    .about_card_box{
+        margin-top: 30px;
+    }
+    .about_menu_teamdetail{
+        margin-left: 22.5%;
+    }
+
+    /* ....faq page.... */
+
+    .accordion_area{
+        padding: 25px 60px;
+    }
+    .accordion-item button{
+        font-size: 24px !important;
+    }
+
+    /* ....reservation page..... */
+
+    .form_space{
+        padding: 80px 0;
+    }
+
+    /* ....pricing page.... */
+
+    .pricing_space{
+        padding: 80px 0;
+    }
+    .about_menu_price{
+        margin-left: 32.1%;
+    }
+    .pricing_card h3{
+        font-size: 24px;
+    }
+    .pricing_card{
+        padding: 40px 30px;
+    }
+    .pricing_card_box .btn{
+        margin-left: 17%;
+    }
+    .pricing_card_box{
+        padding: 30px 35px 0;
+    }
+
+    /* .......portfolio detail....... */
+
+    .portfolio_space1{
+        padding: 80px 0;
+    }
+    .about_menu_portfolio{
+        margin-left: 11.2%;
+    }
+    .page_image{
+        width: 696px;
+    }
+    .page_image img{
+        height: 353.7px;
+    }
+
+    /* ........case studies page...... */
+
+    .portfolio_space{
+        padding: 80px 0;
+    }
+    .about_menu_case{
+        margin-left: 22%;
+    }
+    .button-group{
+        gap: 30px 50px;
+    }
+    .project_card_detail h3 a{
+        font-size: 24px;
+    }
+
+    /* .........blog page........... */
+
+    .blog_space{
+        padding: 80px 0 50px 0;
+    }
+    .about_menu_blog{
+        margin-left: 32%;
+    }
+    .post_content h3 a{
+        font-size: 30px;
+    }
+    .blog_line::before{
+        width: 23%;
+        height: 1.5px;
+    }
+    .blog_post_img1{
+        width: 295.8px;
+        height: 210.7px;
+    }
+    .blog_post_img1 img{
+        width: 295.8px;
+        height: 210.7px;
+    }
+    .post_content1{
+        width: 404.6px;
+    }
+    .post_title .post_circle::after{
+        position: absolute;
+        top: 45%;
+        left: 17.5%;
+    }
+    .post_title1 .post_circle::after{
+        position: absolute;
+        top: 45%;
+        left: 32.5%;
+    }
+    .blog_line1{
+        width: 333.9px;
+    }
+    .blog_line1::before{
+        width: 44%;
+    }
+    .blog_sidebar_sec{
+        margin-top: 40px;
+        height: 455.7px;
+    }
+    .blog_sidebar_sec2{
+        height: 442.7px;
+    }
+    .blog_sidebar_sec3{
+        height: 243.7px;
+    }
+    .blog_sidebar_sec4{
+        height: 550.2px;
+    }
+    .blog_search_box input{
+        width: 696px;
+    }
+
+    /* ........shop detail....... */
+
+    .about_menu_detail{
+        margin-left: 27.5%;
+    }
+    .product_thumb{
+        height: 601px;
+    }
+    .product_about{
+        padding-left: 0;
+        margin-top: 35px;
+    }
+    .shop_space{
+        padding: 80px 0;
+    }
+
+    /* ........shop grid........... */
+
+    .about_menu_grid{
+        margin-left: 32%;
+    }
+
+    /* .........contact page....... */
+
+    .contact_space{
+        padding: 80px 0;
+    }
+    .contact_info{
+        height: 393.9px;
+    }
+    .map_sapce{
+        padding: 80px 0;
+    }
+    .form_title h2{
+        margin-bottom: 7px;
+    }
+    .about_menu_contact{
+        margin-left: 28%;
+    }
+}
+
+@media screen  and (max-width:575px){
+
+    .slider_background{
+        height: 794px !important;
+    }
+    .img_1{
+        height: 338px;
+        width: 400px;
+    }
+    .sec1_space{
+        /* width: 360px; */
+        padding: 80px 0;
+        margin: 0 0;
+    }
+    .our_section{
+        width: 425px;
+        margin-left: 0;
+    }
+    .about_image{
+        width: 401.3px;
+    }
+    .about_image img{
+        width: 401.3px !important;
+    }
+    .s_content h1{
+        font-size: 40px !important;
+    }
+    .s_content button{
+        margin-left: 25%;
+    }
+    .social-item{
+        width: 425.3px;
+        margin: 0 0;
+    }
+    .social_text{
+        width: 401.3px;
+    }
+    .blog-section{
+        width: 425.3px;
+    }
+    .blog-circle{
+        margin-left: -12px;
+        width: 425.3px !important;
+        height: 1365px !important;
+    }
+    .service-card-contact{
+        width: 230px;
+        margin: auto;
+    }
+    .service-card{
+        width: 401.3px;
+    }
+    .portfolio_img img{
+        height: 316px !important;
+        width: 100%;
+        object-fit: cover;
+    }
+    .portfolio_img1 img{
+        height: 215px;
+        width: 100%;
+        object-fit: cover;
+    }
+    .img_hover{
+        width: 100%;
+        height: 316px;
+        position: absolute;
+        top: 13%;
+        left: 0;
+    }
+    .portfolio_detail h3 a{
+        font-size: 24px !important;
+    }
+    .portfolio_detail1 h3 a{
+        font-size: 24px !important;
+    }
+    .img_hover1{
+        width: 100% !important;
+        height: 215px !important;
+    }
+    .sub_title h2{
+        font-size: 34px;
+    }
+    .video_text{
+        padding-top: 60px;
+    }
+    .counter_circle{
+        margin-top: 0 !important;
+        margin-bottom: 50px;
+        margin-left: 105px !important;
+    }
+    .sec_background{
+        padding-bottom: 0;
+        padding-top: 170px;
+    }
+    .counter-value{
+        padding: 0 30px !important;
+    }
+    .counter_text p{
+        padding: 0 0 0 30px !important;
+    }
+    .social_text h2{
+        font-size: 34px !important;
+    }
+    .poduct_section{
+        width: 400px !important;
+        padding-left: -10px !important;
+    }
+    .product-grid{
+        width: 400px;
+        margin: 0 0 !important;
+    }
+    .pro_img_sec{
+        width: 425.3px;
+    }
+    .product_box{
+        border: 1px solid #E3E5DE;
+        margin-left: -10px;
+        width: 401.3px;
+        height: 480px;
+    }
+    .product_img {
+        position: relative;
+        width: 360px !important;
+        height: 345px !important;
+        overflow: hidden;
+        object-fit: cover;
+    }
+    .product_img img {
+        position: relative;
+        width: 360px !important;
+        height: 345px !important;
+        overflow: hidden;
+        object-fit: cover;
+    }
+    .product_img::before{
+        content: '';
+        width: 360px !important;
+        height: 345px !important;
+    }
+    .hover_box{
+        position: absolute;
+        top: 100%;
+        left: 25% !important;
+    }
+    .contact-form{
+        width: 425.3px;
+    }
+    .contact_sec{
+        width: 425.3px;
+    }
+    .contact_sec img{
+        width: 425.3px !important;
+        height: 1300px !important;
+        object-fit: cover;
+    }
+    .contact_background{
+        padding: 70px 30px;
+        width: 395.3px !important;
+        height: 850px !important ;
+        position:absolute;
+        top: 127%;
+        left: 3px !important;
+        transform: translateY(-127%);
+    }
+    .contact_text span{
+        font-size: 12px !important;
+    }
+    .contact_text h2{
+        font-size: 34px !important;
+    }
+    .form_btn button{
+        text-align: center;
+        margin-top: 20px;
+        margin-left: 25%;
+    }
+    .form_text{
+        width: 360px !important;
+    }
+    .form_text input{
+        width: 360px !important;
+    }
+    .input_field1{
+        width: 360px !important;
+    }
+    .form_sec{
+        width: 580px !important;
+        margin-bottom: 20px;
+    }
+    .form_text1 input{
+        width: 360px !important;
+    }
+    .form_text1{
+        width: 360px;
+        height: 60px !important;
+        margin-top: 0;
+    }
+    .form_sec1{
+        width: 580px;
+        margin-bottom: 20px;
+    }
+    .slider_box{
+        width: 400px;
+        height: 400.7px;
+    }
+    .testi_box{
+        width: 400px;
+        margin-left: 0;
+    }
+     .testimonial-item{
+        width: 425.3px;
+        margin: 0 0;
+    }
+    .slider-item{
+        width: 400px;
+    }
+    .blog_img img{
+        width: 400px !important;
+        height: 275px !important;
+    }
+    .blog_img{
+        width: 400px;
+    }
+    .blog_grid{
+        width: 400px;
+        margin-top: 30px;
+    }
+    .blog_sec{
+        width: 400px;
+        margin-left: 10px;
+    }
+    .blog_meta{
+        font-size: 14px;
+    }
+    .blog_meta a{
+        margin-right: 0;
+    }
+    .journal_sec{
+        width: 425.3px;
+        margin: 0 0;
+    }
+    .blog-item{
+        width: 425.3px;
+    }
+   
+    .footer_background{
+        /* width: 360px; */
+        height: 1250px;
+    } 
+    .form_email input{
+        padding: 0 120px 0 20px;
+        width: 322px;
+    }
+    .form_email{
+        width: 322px;
+    }
+    .submit_btn{
+        position: absolute;
+        top: 10px;
+        left: 61% !important;
+    }
+    .footer_logo{
+        margin-bottom: 40px;
+    }
+    .email{
+        width: 351px;
+    }
+    .submit_btn{
+        position: absolute;
+        top: 10px;
+        left: 69%;
+    }
+    .footer_menu_list{
+        flex-wrap: wrap;
+    }
+    .footer_menu_list li{
+        height: 26px;
+    }
+    .footer_menu_list li a{
+        margin-left: 15px;
+    }
+    .play_btn > i{
+        font-size: 16px;
+        height: 60px;
+        width: 60px;
+    }
+    .footer_background{
+        position: absolute;
+        /* top: 1520%; */
+    }
+
+    /*........about page......... */
+
+    .about_menu{
+        margin-left: 32%;
+        margin-top: 3%;
+    }
+    .about_menu{
+        text-align: center;
+    }
+    .about_title{
+        text-align: center;
+    }
+    .about_background{
+        padding: 80px 0;
+    }
+    .about_content_wrap{
+        width: 401px;
+    }
+    .about_content_wrap h2{
+        font-size: 34px;
+    }
+    .about_thumb_img{
+        width: 401px !important;
+        height: 400px !important;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .about_thumb_img img{
+        width: 401px !important;
+        height: 400px !important;
+        object-fit: cover;
+    }
+    .counter_sec_about{
+        width: 425px;
+        height: 1000px;
+    }
+    .about_thumb img{
+        width: 401px;
+        height: 471px;
+    }
+    .title_area h2{
+        font-size: 34px;
+    }
+    .about_content_wrap_section{
+        margin-left: 0;
+        padding-left: 0;
+        border: 0;
+        margin-top: 30px;
+    }
+    .skill_line font{
+        margin-left: 68.8%;
+    }
+    .skill_line .progress_number{
+        margin-left: 68%;
+    }
+    .skill_line .progress_number1{
+        margin-left: 70%;
+    }
+    .team_card_img img{
+        height: 518px;
+        width: 381px;
+    }
+    .team_card_img{
+        height: 537px;
+        width: 401px;
+    }
+    .team_card_img2 img{
+        height: 518px;
+        width: 381px;
+    }
+    .team_card_img2{
+        height: 537px;
+        width: 401px;
+    }
+    .team_card_img1 img{
+        height: 518px;
+        width: 381px;
+    }
+    .team_card_img1{
+        height: 537px;
+        width: 401px;
+    }
+    .team_card_img img{
+        margin-left: 2%;
+    }
+    .team_card_img1 img{
+        margin-left: 2%;
+    }
+    .team_card_img2 img{
+        margin-left: 2%;
+    }
+    .team_card_detail{
+        margin-left: 10%;
+    }
+    .text_area_space{
+        padding: 80px 0;
+    }
+
+     /* .....team page.... */
+     .about_menu_team{
+        margin-top: 3%;
+        margin-left: 32.5%;
+    }
+
+    /* ......team detail....... */
+
+    .about_menu_teamdetail{
+        margin-top: 3%;
+        margin-left: 30%;
+    }
+    .team-detail-space{
+        padding: 80px 0;
+    }
+
+    /* ....faq page.... */
+
+    .accordion_area{
+        padding: 0;
+        border: 0;
+        margin-top: -40px;
+    }
+    .accordion-item button{
+        font-size: 20px !important;
+    }
+    .about_faq{
+        margin-left: 39%;
+    }
+    .about_background{
+        background-repeat: no-repeat;
+    }
+    .faq_space{
+        padding: 50px 0;
+    }
+
+    /* .....reservation page..... */
+
+    .reservation_form{
+        padding: 50px 30px; 
+    }
+
+    /* ....pricing page.... */
+
+    .pricing_card_box .btn{
+        margin-left: 25%;
+    }
+    .about_menu_price{
+        margin-top: 3%;
+        margin-left: 32.1%;
+    }
+
+    /* .......case studies page..... */
+
+    .about_menu_case{
+        margin-top: 3%;
+        margin-left: 30%;
+    }
+
+    /* .......portfolio detail....... */
+
+    .page_image{
+        width: 401.3px;
+    }
+    .about_menu_portfolio{
+        margin-top: 3%;
+        margin-left: 28%;
+    }
+    .page_detail .page_text{
+        font-size: 26px;
+    }
+    .page_image img{
+        height: 203.9px;
+    }
+    .page_detail h3{
+        font-size: 26px;
+    }
+    .page_detail{
+        width: 402px;
+    }
+
+    /* ........blog page......... */
+
+    .post_content h3 a{
+        font-size: 26px;
+    }
+    .about_menu_blog{
+        margin-left: 32%;
+        margin-top: 3%;
+    }
+    .post_content{
+        padding: 30px;
+    }
+    .blog_line{
+        width: 340px;
+    }
+    .blog_line::before{
+        width: 42.7%;
+        height: 1.5px;
+    }
+    .blog_card1{
+        position: relative;
+    }
+    .blog_post_img1{
+        width: 399.8px;
+        height: 256px !important;
+    }
+    .blog_post_img1 img{
+        width: 399.8px;
+        height: 256px !important;
+    }
+    /* .wedding_img{
+        position: absolute;
+        top: 78%;
+    } */
+    .wedding_img img{
+        width: 399.8px;
+        height: 256px !important;
+        position: absolute;
+        top: 78%;
+    }
+    .wedding_img1 img{
+        width: 399.8px;
+        height: 256px !important;
+        position: absolute;
+        top: 155%;
+    }
+    .wedding_img2 img{
+        width: 399.8px;
+        height: 256px !important;
+        position: absolute;
+        top: 233%;
+    }
+    .wedding_img3 img{
+        width: 399.8px;
+        height: 256px !important;
+        position: absolute;
+        top: 310%;
+    }
+    .post_content1{
+        width: 400px;
+        height: 196.6px;
+        position: absolute;
+        border: 1px solid #e3e3e3;
+        top: 100%;
+        left: 0;
+        border-top: none;
+    }
+    .wedding_box{
+        position: absolute;
+        top: 178%;
+    }
+    .wedding_box1{
+        position: absolute;
+        top: 255%;
+    }
+    .wedding_box2{
+        position: absolute;
+        top: 332%;
+    }
+    .wedding_box3{
+        position: absolute;
+        top: 410%;
+    }
+    .post_title .post_circle::after{
+        position: absolute;
+        top: 45%;
+        left: 32%;
+    }
+    .post_title1 .post_circle::after{
+        position: absolute;
+        top: 45%;
+        left: 32.5%;
+    }
+    .blog_line1::before{
+        width: 44%;
+    }
+    .blog_sidebar_sec{
+        margin-top: 40px;
+        padding: 30px;
+        height: 405px;
+    }
+    .blog_sidebar_sec1{
+        padding: 30px;
+        height: 300px;
+    }
+    .blog_sidebar_sec2{
+        padding: 30px;
+        height: 425.7px;
+    }
+    .blog_sidebar_sec3{
+        padding: 30px;
+        height: 226.7px;
+    }
+    .blog_sidebar_sec4{
+        padding: 30px;
+        height: 355.2px;
+    }
+    .blog_search_box input{
+        width: 401.3px;
+    }
+    .pagination_area{
+        position: relative;
+        top: 45.5%;
+    }
+    .wedding_blog{
+        position: relative;
+        top: 50%;
+    }
+    .blog_search_box{
+        position: absolute;
+        top: 101.5% !important;
+    }
+   
+    .widget_line::after{
+        position: absolute;
+        left: 32px;
+    }
+    .widget_line1::after{
+        position: absolute;
+        left: 32px;
+    }
+    .widget_line2::after{
+        position: absolute;
+        left: 32px;
+    }
+    .widget_line3::after{
+        position: absolute;
+        left: 32px;
+    }
+
+    /* .......shop grid......... */
+
+    .pagination_area{
+        margin-top: 30px;
+        margin-bottom: 80px;
+      }
+    .shop_footer{
+        margin-top: 10%;
+    }
+    .about_menu_grid{
+        margin-top: 4%;
+        margin-left: 32%;
+    }
+
+     /* ........shop detail....... */
+
+     .about_menu_detail{
+        margin-top: 3%;
+        margin-left: 28%;
+    }
+    .product_thumb{
+        height: 404.7px;
+    }
+    .product_about .shop_price{
+        font-size: 24px;
+        margin-bottom: 9px;
+    }
+    .product_about h2{
+        font-size: 32px;
+        margin-bottom: 10px;
+    }
+    .comment_img{
+        height: 100px;
+        width: 100px;
+        margin-bottom: 30px;
+    }
+    .post_comment{
+        height: 328.2px;
+        display: block !important;
+    }
+    .children{
+        margin-left: 40px;
+    }
+    .children .post_comment{
+        height: 306.2px;
+    }
+
+    /* ..........contact page........... */
+
+    .contact_info{
+        height: 393.9px;
+    }
+    .form_title h2{
+        font-size: 34px;
+        margin-bottom: 7px;
+    }
+    /* .map_group input{
+        width: 341.3px;
+    } */
+     .contact_map_form{
+        padding: 50px 30px;
+    }
+    .about_menu_contact{
+        margin-left: 33%;
+        margin-top: 3%;
+    }
+    /* .owl-item,
+    .owl-stage{
+        width: 335px !important;
+    } */
+}
+
+@media screen and (max-width:375px) {
+    .s_content{
+        padding-top: 40px;
+    }
+    .s_content p{
+        font-size: 16px;
+        margin: 0;
+    }
+        .slider_background {
+        height: 704px !important;
+    }
+    .slider_image{
+        padding: 0;
+    }
+    .s_content button {
+        margin-top: 10px;
+        margin-left: 18%;
+    }
+    .about_image img {
+        width: 291.3px !important;
+    }
+    .about_content h2{
+        font-size: 28px;
+    }
+    .about_sec{
+        padding: 0 15px;
+    }
+
+    .social-item {
+        width: 320.3px;
+        margin: 0 0;
+    }
+    .social_text{
+        width: 100%;
+    }
+    .service-card {
+        width: 294.3px;
+    }
+        .service-card-contact {
+        width: 200px;
+        margin: auto;
+    }
+    .service-card-contact h4{
+        font-size: 25px;
+    }
+    .video_text h2{
+        font-size: 30px;
+    }
+    .counter_circle{
+        margin-left: 45px !important;
+    }
+    .sub_title h2{
+        font-size: 30px;
+    }
+    .product-grid {
+        width: 320px;
+    }
+    .product_box {
+        width: 280px;
+        height: 385px;
+    }
+    .product_img img{
+        width: 245px !important;
+        height: 240px !important;
+    }
+    .product_img{
+        width: 245px !important;
+        height: 240px !important;
+    }
+    .contact_background {
+        width: 274.3px !important;
+        padding:  50px 30px;
+        height: 804px !important;
+        top: 50%;
+        transform: translateY(-122%);
+    }  
+    .form_text input {
+        width: 237px !important;
+    }
+    .form_text1 input {
+        width: 237px !important;
+    }
+    .form_btn button{
+        margin-left: 10%;
+    }
+    .contact_sec img{
+        height: 1150px !important;
+        width: 320px !important;
+    }
+    .social_text h2{
+        padding-top: 0;
+    }
+    .slider_box {
+        width: 287px;
+        height: 400.7px;
+    }
+    .blog_img img {
+        width: 282px !important;
+    }
+    .blog_img {
+        width: 282px;
+    }
+    .blog-contact{
+        padding: 15px;
+    }
+    .blog_grid {
+        width: 283px;
+    }
+    .blog-contact h3 a{
+        margin-bottom: 0;
+    }
+    .footer_top {
+        padding: 50px 0;
+    }
+    .social_text {
+        width: 320px;
+    }
+    .social_text h2{
+        font-size: 25px !important;
+    }
+    .footer_bottom{
+        padding: 50px 0 30px;
+    }
+    .form_email input{
+        width: 280px;
+    }
+    .submit_btn{
+        left: 50% !important;
+    }
+    .footer_menu{
+        width: 280px;
+    }
+    .copyright_sec {
+        width: 300px;
+    }
+    .footer_background {
+        width: 300PX;
+        height: 1170px;
+    }
+}
